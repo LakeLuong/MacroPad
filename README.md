@@ -14,11 +14,11 @@ I made this project because I was really interested in learning how to use the Q
 
 <img width="632" height="427" alt="image" src="https://github.com/user-attachments/assets/4db7644f-1855-477f-b338-0f73821c2904" />
 
-- Seeed XIAO RP2040 (1) — Controls the macropad and executes the programmed keyboard shortcuts.
-- Kailh Brown MX Switches (6) — Provide tactile mechanical inputs for each shortcut.
-- Blue DSA Keycaps (6) — Cover the mechanical switches and provide a comfortable typing surface.
-- Rotary Encoder with Knob (1) — Controls scrolling and performs the redo shortcut when pressed.
-- M3 Brass Heat-Set Inserts (4) — Provide durable threaded mounting points inside the enclosure.
-- M3 x 8mm Pan Head Screws (4) — Secure the top plate to the bottom enclosure.
-- Custom Two-Layer PCB (1) — Electrically connects the switches and rotary encoder to the microcontroller.
-- 3D-Printed Enclosure (1) — Houses, supports, and protects the electronic components.
+- Seeed XIAO RP2040 (1)
+- Kailh Brown MX Switches (6) 
+- Blue DSA Keycaps (6) 
+- Rotary Encoder with Knob (1) 
+- M3 Brass Heat-Set Inserts (5) 
+- M3 x 8mm Pan Head Screws (5) 
+- Custom Two-Layer PCB (1) 
+- 3D-Printed Enclosure (1) - Self-sourced with my own 3d printer
